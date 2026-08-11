@@ -1,5 +1,3 @@
-# translations.py
-
 TRANSLATIONS = {
     "de": {
         "login_title": "🔒 Bitte geben Sie das Passwort ein, um fortzufahren.",
@@ -118,6 +116,30 @@ TRANSLATIONS = {
 - **Skalierbarkeit:** Ein Application Load Balancer verteilt Traffic an eine Auto Scaling Group (1 bis 4 EC2-Instanzen mit Amazon Linux 2023). Skalierung erfolgt über CPU-Target-Tracking (60%).
 - **Automatisiertes Bootstrapping:** EC2-Instanzen initialisieren sich per User-Data-Script, installieren Docker und starten die containerisierte App (`aws-tools-app:v1.0.5`) vollautomatisch.
 - **Sicherheit & DB:** Isolierte RDS PostgreSQL 15 Instanz in privaten Subnetzen mit automatisiertem Backup-Zyklus. SSH-Zugriff auf den Bastion Host ist streng auf die IP-Adresse des Deployers begrenzt.""",
+            },
+            {
+                "title": "☕ ⚛️ Employee Platform — Full-Stack Java & React Projekt",
+                "tech_stack": "Java, Spring Boot, Spring Security, JWT, JPA, Hibernate, PostgreSQL, Flyway, MapStruct, JUnit 5, Mockito, React, Next.js, TypeScript, Tailwind CSS",
+                "date": "2026",
+                "link": "https://github.com/deroso2017/employee-platform",
+                "desc": """Entwicklung einer Full-Stack Employee-Management-Plattform zur Demonstration moderner Java-Backend-Entwicklung mit Spring Boot und einem modernen React/Next.js-Frontend.
+
+**Das Backend (Java & Spring Boot):**
+- **RESTful API:** Entwicklung einer strukturierten REST-API für die Verwaltung von Mitarbeitern und Abteilungen mit Spring Boot.
+- **Enterprise-Architektur:** Umsetzung einer mehrschichtigen Architektur mit Controllern, Services, Repositories, DTOs, Entities und Mappings.
+- **Datenbank & Persistenz:** Integration von PostgreSQL mit Spring Data JPA und Hibernate für Object-Relational Mapping und Datenpersistenz.
+- **Datenbank-Migrationen:** Einsatz von Flyway für versionierte und reproduzierbare Datenbank-Schema-Migrationen.
+- **Authentifizierung & Autorisierung:** Implementierung einer zustandslosen JWT-basierten Authentifizierung mit Spring Security und rollenbasierter Zugriffskontrolle.
+- **API-Funktionen:** Implementierung von Pagination, Sortierung, Suche, CRUD-Operationen für Mitarbeiter und Zuordnung von Abteilungen.
+- **Daten-Mapping:** Verwendung von MapStruct zur sauberen Konvertierung zwischen Entities, Request-DTOs und Response-DTOs.
+- **Testing:** Implementierung automatisierter Unit-Tests mit JUnit 5 und Mockito zur Überprüfung der Business-Logik im Service-Layer.
+
+**Das Frontend (React & Next.js):**
+- **Moderne Webanwendung:** Entwicklung eines responsiven Frontends mit React, Next.js, TypeScript und Tailwind CSS.
+- **API-Integration:** Anbindung der Next.js-Anwendung an die Spring-Boot-REST-API für Authentifizierung, Mitarbeiterverwaltung und Abteilungsverwaltung.
+- **Authentifizierung:** Integration der JWT-basierten Authentifizierung mit geschützten Routen und rollenabhängigen Benutzeroberflächen.
+- **Mitarbeiterverwaltung:** Entwicklung einer intuitiven Benutzeroberfläche zum Erstellen, Bearbeiten, Suchen, Filtern und Verwalten von Mitarbeitern.
+- **Full-Stack-Architektur:** Verbindung eines produktionsorientierten Spring-Boot-Backends mit einem modernen React/Next.js-Frontend zu einer vollständigen Full-Stack-Anwendung.""",
             },
             {
                 "title": "🏛️ Fox Academy — Navigator App",
@@ -364,6 +386,30 @@ TRANSLATIONS = {
 - **Self-Healing Auto-Scaling:** Deployed an Application Load Balancer routing HTTP traffic to an auto-scaling cluster of EC2 instances (scaling from 1 to 4 nodes triggered via CPU usage thresholds).
 - **Automated Bootstrap Sequence:** EC2 host nodes bootstrap dynamically via custom shell scripts to install Docker, assemble localized environment layers, and run the containerized `shaahin1359/aws-tools-app:v1.0.5` application image.
 - **Secure Backend Gating:** Isolated RDS PostgreSQL databases inside private networks. Configured zero-trust Security Groups and locked down admin Bastion host access via real-time deployer IP lookups.""",
+            },
+            {
+                "title": "☕ ⚛️ Employee Platform — Full-Stack Java & React Project",
+                "tech_stack": "Java, Spring Boot, Spring Security, JWT, JPA, Hibernate, PostgreSQL, Flyway, MapStruct, JUnit 5, Mockito, React, Next.js, TypeScript, Tailwind CSS",
+                "date": "2026",
+                "link": "https://github.com/deroso2017/employee-platform",
+                "desc": """Designed and built a full-stack Employee Management Platform to demonstrate enterprise-level Java backend development combined with a modern React/Next.js frontend.
+
+**The Backend (Java & Spring Boot):**
+- **RESTful API:** Developed a structured REST API for employee and department management using Spring Boot.
+- **Enterprise Architecture:** Applied a layered architecture with Controllers, Services, Repositories, DTOs, Entities, and Mappers.
+- **Database & Persistence:** Integrated PostgreSQL with Spring Data JPA and Hibernate for object-relational mapping and database persistence.
+- **Database Migrations:** Implemented Flyway for version-controlled and reproducible database schema migrations.
+- **Authentication & Authorization:** Implemented stateless JWT-based authentication with Spring Security and role-based access control.
+- **API Features:** Added pagination, sorting, searching, employee CRUD operations, and department assignment.
+- **Data Mapping:** Used MapStruct to safely map between database entities, request DTOs, and response DTOs.
+- **Testing:** Implemented automated unit testing with JUnit 5 and Mockito for service-layer business logic.
+
+**The Frontend (React & Next.js):**
+- **Modern Web Application:** Building a responsive frontend using React, Next.js, TypeScript, and Tailwind CSS.
+- **API Integration:** Connecting the Next.js application to the Spring Boot REST API for authentication, employee management, and department operations.
+- **Authentication:** Integrating JWT-based authentication with protected routes and role-aware user interfaces.
+- **Employee Management:** Providing an intuitive interface for creating, updating, searching, filtering, and managing employees.
+- **Full-Stack Architecture:** Connecting a production-oriented Spring Boot backend with a modern React/Next.js frontend to create a complete full-stack application.""",
             },
             {
                 "title": "🏛️ Fox Academy — Navigator App",
