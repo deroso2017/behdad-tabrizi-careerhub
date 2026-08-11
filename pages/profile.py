@@ -177,7 +177,9 @@ with right_col:
         st.markdown("---")
         st.markdown(t["sidebar_stack_head"])
         st.markdown("- **Frontend:** Next.js, React, TypeScript, Angular")
-        st.markdown("- **Backend:** Node.js, Express, Python, REST APIs")
+        st.markdown(
+            "- **Backend:** Node.js, Express, Python, REST APIs, Java, Spring Boot"
+        )
         st.markdown("- **Cloud & DB:** AWS, Docker, PostgreSQL, CI/CD")
 
 # --- Footer ---
