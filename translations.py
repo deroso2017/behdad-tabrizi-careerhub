@@ -43,9 +43,9 @@ TRANSLATIONS = {
         "tab_edu": "🎓 Abschlüsse & Trainings",
         "tab_skills": "🧠 Stärken & Kompetenzen",
         "exp_content": """
-        * **01.2024 – 07.2025 | Fox products GmbH (Köln)** *Frontend-Entwicklung von NFT- & Krypto-Anwendungen mittels Next.js, Qualitätssicherungssysteme und Absicherung der IT-Systemverfügbarkeit.*
-        * **07.2018 – 01.2024 | Deroso solutions GmbH (Köln)** *Entwicklung moderner Fullstack-Webanwendungen (Angular, React, Next.js, JS, HTML/CSS) sowie Betreuung digitaler Ökosysteme via WordPress und Webflow.*
-        * **Frühere Meilensteine:** Freiberuflicher Dozent für Mathematik & IT, IT-Fachberater & Systemmontage.
+        - **08.2025 – heute | Freelancer** *Fullstack-Entwicklung mit Angular, Next.js, Python (Streamlit, Flask, Django) und Java (Spring Boot). AWS: Einrichtung und Optimierung von Cloud-Ressourcen (Lambda, S3, EC2, CloudFormation, IAM) sowie Implementierung von CI/CD-Pipelines für automatisierte Deployments mit Terraform.*
+        - **01.2024 – 07.2025 | Fox products GmbH (Köln)** *Frontend-Entwicklung von NFT- und Krypto-Anwendungen mit Next.js, Qualitätssicherungs-Pipelines sowie Sicherstellung der IT-Systemverfügbarkeit.*
+        - **07.2018 – 01.2024 | Deroso solutions GmbH (Köln)** *Entwicklung moderner Full-Stack-Webanwendungen (Angular, React, Next.js, JS, HTML/CSS) und Verwaltung digitaler Ökosysteme über WordPress und Webflow.*
         """,
         "edu_content": """
         * **AWS Cloud Engineering Intensiveaktivität** — neuefische GmbH (02.2026 – 05.2026)
@@ -99,6 +99,35 @@ TRANSLATIONS = {
         "nav_certifications": "Zertifikate",
         # --- Dynamic Projects List ---
         "projects_list": [
+            {
+                "title": "🚀🤖 JOBNORA — KI-gestützte Job- und Karriereplattform",
+                "tech_stack": "Python, Django REST Framework, Next.js, TypeScript, PostgreSQL, Redis, Celery, Docker, Caddy, Stripe, Google OAuth, LinkedIn OAuth, KI-/LLM-Integration, Tavily",
+                "date": "2026",
+                "link": "https://jobnora-ai.com",
+                "desc": """Konzeption, Architektur, Entwicklung und produktiver Betrieb von JOBNORA – einer KI-gestützten Karriereplattform, die Bewerber bei der Jobsuche, der Verwaltung ihres beruflichen Profils, der Optimierung ihrer Bewerbungsunterlagen und der Organisation ihrer Bewerbungsprozesse unterstützt.
+
+**Die Webanwendung (Next.js & Django):**
+- **Moderne Full-Stack-Architektur:** Entwicklung einer modularen Anwendung mit Next.js, TypeScript und Django REST Framework sowie PostgreSQL als Datenbank und einer klaren Trennung zwischen Frontend und Backend.
+- **Intelligentes CV-Management:** Implementierung des Uploads und der Verarbeitung von Lebensläufen, der strukturierten Datenextraktion sowie der Verwaltung von Bewerberprofilen und Zertifikaten.
+- **KI-gestützte Lebenslaufanalyse:** Integration einer KI-basierten Analyse zur Identifikation von Stärken, fehlenden Informationen und Optimierungspotenzialen – mit ausdrücklicher Freigabe durch den Nutzer vor der Übernahme vorgeschlagener Profiländerungen.
+- **Intelligente Jobsuche:** Entwicklung KI-gestützter Such- und Empfehlungsprozesse, die passende Stellenangebote anhand von Qualifikationen, Berufserfahrung, Fähigkeiten und individuellen Arbeitspräferenzen ermitteln.
+- **Bewerbungsmanagement:** Entwicklung von Funktionen zur Verwaltung von Bewerbungen und zur Erstellung individueller Bewerbungsunterlagen, einschließlich optimierter Lebensläufe und Anschreiben.
+- **Mehrsprachige Benutzeroberfläche:** Implementierung einer deutsch- und englischsprachigen Benutzeroberfläche.
+- **Authentifizierung und Benutzerverwaltung:** Integration sicherer Authentifizierungsprozesse mit django-allauth, JWT sowie Google- und LinkedIn-OAuth.
+
+**Backend & KI-Infrastruktur (Django, Celery & Redis):**
+- **Asynchrone Verarbeitung:** Implementierung von Celery-Workern, Redis und zeitgesteuerten Hintergrundprozessen für zuverlässige und ressourcenschonende Verarbeitung.
+- **Flexible KI-Integration:** Entwicklung einer erweiterbaren Integrationsschicht für KI-Modelle zur Lebenslaufanalyse, Profilanreicherung und intelligenten Jobsuche.
+- **Intelligente Stellensuche:** Integration der Tavily-Suchtechnologie zur Unterstützung KI-gestützter Recherche und Verarbeitung relevanter Stellenangebote.
+- **Dokumentenverarbeitung:** Entwicklung spezialisierter Workflows zur Verarbeitung und professionellen Darstellung von Lebensläufen und Bewerbungsdokumenten.
+
+**Produktionsinfrastruktur & Deployment (Docker & Linux VPS):**
+- **Containerisierte Systemarchitektur:** Produktiver Betrieb von PostgreSQL, Redis, Django, Next.js, Celery-Workern, Celery Beat, CV-Renderer und Caddy mit Docker Compose.
+- **Produktivdeployment:** Einrichtung und Bereitstellung auf einem Linux-VPS mit HTTPS, Reverse-Proxy-Routing, persistenten Diensten, Health Checks und automatischen Neustartmechanismen.
+- **Sichere Konfiguration:** Trennung sensibler Zugangsdaten und produktionsspezifischer Konfigurationen vom Anwendungscode.
+- **Zahlungsintegration:** Integration von Stripe Checkout, Abonnementverwaltung, Webhooks für Zahlungs- und Vertragsereignisse sowie Kunden-Billing-Portal.
+- **Betriebsstabilität:** Implementierung von Service-Health-Checks, zentralisiertem Container-Logging, geplanter Hintergrundverarbeitung und automatisierten Production-Smoke-Tests.""",
+            },
             {
                 "title": "🛠️☁️ AWS Tools & Infrastructure Stack — AWS Capstone Projekt",
                 "tech_stack": "Python, Streamlit, Boto3, Supabase, Terraform, AWS (VPC, ALB, ASG, EC2, RDS, Lambda, S3), Docker",
@@ -313,9 +342,9 @@ TRANSLATIONS = {
         "tab_edu": "🎓 Credentials & Training",
         "tab_skills": "🧠 Strengths & Core Skills",
         "exp_content": """
-        * **01.2024 – 07.2025 | Fox products GmbH (Cologne)** *Frontend development of NFT & Crypto applications using Next.js, quality assurance pipelines, and ensuring IT system availability.*
-        * **07.2018 – 01.2024 | Deroso solutions GmbH (Cologne)** *Built modern full-stack web applications (Angular, React, Next.js, JS, HTML/CSS) and managed digital ecosystems via WordPress and Webflow.*
-        * **Prior Experience:** Freelance Lecturer for Mathematics & IT, Computer System Specialist & Technical Sales Advisory.
+        - **08.2025 – present | Freelancer** *Full-stack development with Angular, Next.js, Python (Streamlit, Flask, Django), and Java (Spring Boot). AWS: provisioning and optimizing cloud resources (Lambda, S3, EC2, CloudFormation, IAM) and implementing CI/CD pipelines for automated deployments with Terraform.*
+        - **01.2024 – 07.2025 | Fox products GmbH (Cologne)** *Frontend development of NFT & Crypto applications using Next.js, quality assurance pipelines, and ensuring IT system availability.*
+        - **07.2018 – 01.2024 | Deroso solutions GmbH (Cologne)** *Built modern full-stack web applications (Angular, React, Next.js, JS, HTML/CSS) and managed digital ecosystems via WordPress and Webflow.*
         """,
         "edu_content": """
         * **AWS Cloud Engineering Intensive** — neuefische GmbH (02.2026 – 05.2026)
@@ -369,6 +398,35 @@ TRANSLATIONS = {
         "nav_certifications": "Certifications",
         # --- Dynamic Projects List ---
         "projects_list": [
+            {
+                "title": "🚀🤖 JOBNORA — AI-Powered Job Search & Career Management Platform",
+                "tech_stack": "Python, Django REST Framework, Next.js, TypeScript, PostgreSQL, Redis, Celery, Docker, Caddy, Stripe, Google OAuth, LinkedIn OAuth, AI/LLM Integration, Tavily",
+                "date": "2026",
+                "link": "https://jobnora-ai.com",
+                "desc": """Designed, architected, and deployed JOBNORA, a production-ready AI-powered career platform that helps job seekers manage their professional profiles, discover relevant opportunities, optimize their CVs, and manage job applications through an intelligent, user-friendly interface.
+
+**The Web Application (Next.js & Django):**
+- **Modern Full-Stack Architecture:** Built a modular application using Next.js, TypeScript, and Django REST Framework, with a PostgreSQL database and a clean separation between frontend and backend services.
+- **Intelligent CV Management:** Implemented CV upload, document processing, structured profile extraction, profile enrichment, and certification management.
+- **AI-Powered CV Analysis:** Integrated AI-driven CV analysis to identify strengths, missing information, and improvement opportunities, with user approval before applying suggested profile changes.
+- **Smart Job Discovery:** Developed AI-assisted job search and recommendation workflows to identify relevant opportunities based on candidate profiles, skills, preferences, and employment requirements.
+- **Career Application Management:** Built workflows for managing job applications and generating application documents, including tailored CVs and cover letters.
+- **Multilingual Experience:** Implemented English and German interfaces to support an international user base.
+- **Authentication & User Management:** Integrated secure authentication using allauth, JWT, Google OAuth, and LinkedIn OAuth.
+
+**The Backend & AI Infrastructure (Django, Celery & Redis):**
+- **Asynchronous Processing:** Implemented Celery workers, Redis, and scheduled tasks for background processing and reliable execution of resource-intensive workflows.
+- **AI Provider Integration:** Designed an adaptable AI integration layer for CV analysis, profile enrichment, and intelligent job discovery.
+- **Job Search Intelligence:** Integrated Tavily-powered search capabilities to support AI-assisted discovery and processing of job opportunities.
+- **Document Processing:** Built dedicated CV processing and rendering workflows to handle professional application documents.
+
+**Production Infrastructure & Deployment (Docker & Linux VPS):**
+- **Containerized Architecture:** Deployed PostgreSQL, Redis, Django, Next.js, Celery workers, Celery Beat, CV renderer, and Caddy using Docker Compose.
+- **Production Deployment:** Configured a Linux VPS deployment with HTTPS, reverse proxy routing, persistent services, health checks, and automated container restart policies.
+- **Secure Configuration:** Separated production secrets and environment configuration from application source code.
+- **Payment Infrastructure:** Integrated Stripe Checkout, subscription lifecycle events, billing webhooks, and customer billing portal workflows.
+- **Operational Reliability:** Implemented service health checks, centralized container logging, background task scheduling, and production smoke tests.""",
+            },
             {
                 "title": "🛠️☁️ AWS Tools & Infrastructure Stack — AWS Capstone Project",
                 "tech_stack": "Python, Streamlit, Boto3, Supabase, Terraform, AWS (VPC, ALB, ASG, EC2, RDS, Lambda, S3), Docker",
